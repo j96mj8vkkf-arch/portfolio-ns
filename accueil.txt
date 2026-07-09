@@ -1,0 +1,29 @@
+PORTFOLIO - DESIGNER D'ESPACE
+=====================================
+
+Nom : Nolwen Serrain
+Métier : Designer d'espace
+
+Accroche :
+Bienvenue dans mon univers, où chaque projet traduit une réflexion, une intention et une attention portée à l'expérience de l'utilisateur.
+
+À propos :
+Diplômé en architecture d'intérieure à l'école de Condé Nice, je travaille sur des projets d'architecture intérieure et de scénographie, du concept aux plans d'exécution.
+
+Coordonnées :
+Email : nolwensrrn@gmail.com
+Téléphone : 06 19 38 02 44
+Ville : Nice
+
+Compétences Logicielles :
+SketchUp, V-Ray, AutoCAD, Photoshop, Indesign
+
+=====================================
+PROJETS
+=====================================
+
+1. Mémoire : Clinique Alzheimer
+   Voir : projets/Mémoire/projet.txt
+
+2. Loop : Centre d'aide pour jeunes
+   Voir : projets/Loop/projet.txt
